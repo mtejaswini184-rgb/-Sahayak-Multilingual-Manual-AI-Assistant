@@ -1,0 +1,4 @@
+-- SAHAYAK now creates its SQLite schema automatically at startup.
+-- Docker database location: /app/data/sahayak.db
+-- Local database location: data/sahayak.db
+-- No SQL Server installation or manual schema execution is required.

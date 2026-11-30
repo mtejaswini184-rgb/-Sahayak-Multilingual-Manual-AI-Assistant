@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+data/sahayak.db
+data/*.db
+data/uploads/*
+data/voice/*

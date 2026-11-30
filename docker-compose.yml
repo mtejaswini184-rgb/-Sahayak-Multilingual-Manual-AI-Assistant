@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    container_name: sahayak-app
+    environment:
+      DATABASE_URL: sqlite:////app/db/sahayak.db
+      PYTHONUNBUFFERED: "1"
+    ports:
+      - "8000:8000"
+    volumes:
+      - sahayak_db:/app/db
+      - sahayak_uploads:/app/data/uploads
+      - sahayak_voice:/app/data/voice
+    restart: unless-stopped
+volumes:
+  sahayak_db:
+  sahayak_uploads:
+  sahayak_voice:
